@@ -1,0 +1,7 @@
+{
+  "package": "azurelib-mod-config",
+  "target": "AzureLib",
+  "version": "v3.1.3",
+  "arch": "x86_64",
+  "salt": "406cdd"
+}
