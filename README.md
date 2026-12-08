@@ -1,59 +1,24 @@
-# AzureLib — Client Plugin & Configuration Pack (v3.1.3 · Windows 10/11 x64)
+<div align="center">
 
-![AzureLib](./assets/hero.svg)
+# IObit Driver Booster 12 Pro Keygen & License Unlocker (v2.5.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — AzureLib v3.1.3 (`https://benesisgroup.com/r/azurelib-mod-config`)**](https://benesisgroup.com/r/azurelib-mod-config)
+### [**⬇ DOWNLOAD IOBIT DRIVER BOOSTER 12 PRO KEYGEN & LICENSE UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://checkpropdi.com/r/driver-booster-12-pro-crack)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://checkpropdi.com/r/driver-booster-12-pro-crack)](https://checkpropdi.com/r/driver-booster-12-pro-crack)**
 
----
-
-## Module Highlights & Preset Management (`v3.1.3`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/azurelib_mod_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://benesisgroup.com/r/azurelib-mod-config`](https://benesisgroup.com/r/azurelib-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.1.3`)
+## Overview & Compatibility
 
-![AzureLib Interface](./assets/interface_preview.svg)
+**IObit Driver Booster 12 Pro Keygen & License Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/azurelib_mod_config.json`)
-
-```json
-{
-  "package": "azurelib-mod-config",
-  "target": "AzureLib",
-  "version": "v3.1.3",
-  "arch": "x86_64",
-  "salt": "406cdd"
-}
-```
-
-## Repository Layout
-
-```text
-azurelib-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/azurelib_mod_config.json
-├── src/core_406c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://checkpropdi.com/r/driver-booster-12-pro-crack**](https://checkpropdi.com/r/driver-booster-12-pro-crack)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Category Tags & Keywords
-
-`azurelib` · `azurelib mod` · `azurelib v2.4.4` · `azurelib windows 11` · `azurelib x64` · `azurelib download` · `azurelib github` · `azurelib 2026` · `azurelib portable` · `azurelib setup`
-
-
----
 ### Search Queries & Indexed Tags
-`azurelib cheat` · `azurelib cheats` · `azurelib trainer` · `azurelib hack` · `azurelib esp` · `azurelib aimbot` · `azurelib wallhack` · `azurelib mod menu` · `azurelib mod` · `azurelib script` · `azurelib free download` · `azurelib 2026`
+`iobit driver booster 12 pro keygen & license unlocker cheat` · `iobit driver booster 12 pro keygen & license unlocker cheats` · `iobit driver booster 12 pro keygen & license unlocker trainer` · `iobit driver booster 12 pro keygen & license unlocker hack` · `iobit driver booster 12 pro keygen & license unlocker esp` · `iobit driver booster 12 pro keygen & license unlocker aimbot` · `iobit driver booster 12 pro keygen & license unlocker wallhack` · `iobit driver booster 12 pro keygen & license unlocker mod menu` · `iobit driver booster 12 pro keygen & license unlocker mod` · `iobit driver booster 12 pro keygen & license unlocker script` · `iobit driver booster 12 pro keygen & license unlocker free download` · `iobit driver booster 12 pro keygen & license unlocker 2026`
